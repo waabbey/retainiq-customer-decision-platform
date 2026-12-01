@@ -228,7 +228,6 @@ __pycache__/
 *.py[cod]
 checkpoints/
 dashboard/app_backup.py
-dashboard/data/*.pkl
 
 # Temporary files
 *.log
