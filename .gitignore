@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# RetainIQ project exclusions
+__pycache__/
+*.py[cod]
+checkpoints/
+dashboard/app_backup.py
+dashboard/data/*.pkl
+
+# Temporary files
+*.log
+.DS_Store

@@ -1,0 +1,6 @@
+Final_Decision,Customer_Count,Average_Conversion_Uplift,Average_Spend_Uplift,Campaign,Customer_Percentage,Recommended_Business_Action
+Do Not Target,766,-0.0044,-0.783,Mens E-Mail,5.9919,Exclude from campaign prioritisation for now.
+Prioritise for Controlled Pilot,10694,0.0091,1.1534,Mens E-Mail,83.6514,Run a controlled campaign pilot and measure actual results.
+Review,1324,0.0022,-0.2275,Mens E-Mail,10.3567,Investigate further and collect more experimental evidence.
+Do Not Target,3136,-0.0043,-0.7005,Womens E-Mail,24.4847,Exclude from campaign prioritisation for now.
+Review,9672,0.0073,0.957,Womens E-Mail,75.5153,Investigate further and collect more experimental evidence.
